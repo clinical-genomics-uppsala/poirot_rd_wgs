@@ -307,6 +307,13 @@
       "N"
     ]
   },
+    "results/somalier.html": {
+    "name": "_copy_somalier_html",
+    "file": "qc/somalier_trio/somalier_relate.html",
+    "types": [
+      "N"
+    ]
+  },
   "results/peddy.html": {
     "name": "_copy_peddy_html",
     "file": "qc/peddy/peddy.html",
