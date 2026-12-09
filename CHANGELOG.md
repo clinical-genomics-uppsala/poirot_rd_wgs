@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.2](https://github.com/clinical-genomics-uppsala/poirot_rd_wgs/compare/v1.2.1...v1.2.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* handle single sample runs in create_somalier_mqc_config.py ([c3c9bd2](https://github.com/clinical-genomics-uppsala/poirot_rd_wgs/commit/c3c9bd2e60050cd3c876bf216eeb975c2daa0080))
+* linting ([25dec4b](https://github.com/clinical-genomics-uppsala/poirot_rd_wgs/commit/25dec4b60cc0964f95a064ff1ca7e1f190a1930d))
+
 ## [1.2.1](https://github.com/clinical-genomics-uppsala/poirot_rd_wgs/compare/v1.2.0...v1.2.1) (2026-06-26)
 
 
